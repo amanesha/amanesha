@@ -26,9 +26,9 @@
 # 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total_PRs-878-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Total pull requests: 878" />
-  <img src="https://img.shields.io/badge/PRs_Merged-851-8957E5?style=for-the-badge&logo=git&logoColor=white" alt="Pull requests merged: 851" />
-  <img src="https://img.shields.io/badge/PRs_Reviewed-159-238636?style=for-the-badge&logo=github&logoColor=white" alt="Pull requests reviewed: 159" />
-  <img src="https://img.shields.io/badge/Commits-2.2k-D29922?style=for-the-badge&logo=git&logoColor=white" alt="Commits: 2.2k" />
+  <img src="https://img.shields.io/badge/Total_PRs-878-blue?style=flat-square&logo=github" />
+  <img src="https://img.shields.io/badge/PRs_Merged-851-purple?style=flat-square&logo=git" />
+  <img src="https://img.shields.io/badge/PRs_Reviewed-159-green?style=flat-square&logo=github" />
+  <img src="https://img.shields.io/badge/Commits-2.2K-orange?style=flat-square&logo=git" />
 </p>
 
