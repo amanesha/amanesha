@@ -23,12 +23,12 @@
   <img src="https://img.shields.io/badge/Adobe_XD-470137?style=flat-square&logo=adobexd&logoColor=FF61F6" />
 </p>
 
-# 📊 GitHub Stats
+<h2>📊 GitHub Stats</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Total_PRs-878-blue?style=flat-square&logo=github" />
-  <img src="https://img.shields.io/badge/PRs_Merged-851-purple?style=flat-square&logo=git" />
-  <img src="https://img.shields.io/badge/PRs_Reviewed-159-green?style=flat-square&logo=github" />
-  <img src="https://img.shields.io/badge/Commits-2.2K-orange?style=flat-square&logo=git" />
-</p>
+<ul>
+  <li>🔵 <strong>Total PRs:</strong> 878</li>
+  <li>🟣 <strong>PRs Merged:</strong> 851</li>
+  <li>🟢 <strong>PRs Reviewed:</strong> 159</li>
+  <li>🟡 <strong>Commits:</strong> 2.2K</li>
+</ul>
 
