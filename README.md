@@ -26,8 +26,7 @@
 # 📊 GitHub Stats
 
 <p align="center">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=amanesha&theme=github-dark&hide_border=true" />
+  <img src="https://github-stats-extended.vercel.app/api?username=amanesha&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&hide=stars,prs,issues,contribs&hide_rank=true" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=amanesha&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
