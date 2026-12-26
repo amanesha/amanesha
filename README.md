@@ -26,7 +26,11 @@
 # 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=amanesha&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&hide=stars,prs,issues,contribs&hide_rank=true" />
+  <img src="https://img.shields.io/badge/Total_PRs-878-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Total pull requests: 878" />
+  <img src="https://img.shields.io/badge/PRs_Merged-851-8957E5?style=for-the-badge&logo=git&logoColor=white" alt="Pull requests merged: 851" />
+  <img src="https://img.shields.io/badge/PRs_Reviewed-159-238636?style=for-the-badge&logo=github&logoColor=white" alt="Pull requests reviewed: 159" />
+  <img src="https://img.shields.io/badge/Commits-2.2k-D29922?style=for-the-badge&logo=git&logoColor=white" alt="Commits: 2.2k" />
+  <br><br>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=amanesha&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
